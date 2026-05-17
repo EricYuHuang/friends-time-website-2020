@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Home | Friends Time</title>
+        <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200;0,300;0,400;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,600;1,700;1,800;1,900&family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,300;1,400;1,600;1,700;1,800&display=swap" rel="stylesheet"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link href="style.css" type="text/css" rel="stylesheet">
+        <link href="reset.css" type="text/css" rel="stylesheet">
+    </head>
+    <body>
+        <div class="wrapper">
+            <header class="bold">
+                <!-- The title with logo -->
+                    <h1 class="title">
+                        <a href="index.html">
+                            <img class="logo" src="img/Friends%20Time%20Studio%20Logo%202021.png" alt="Friends Time Studio Logo"/>
+                            <span>FRIENDS TIME</span>
+                        </a>
+                    </h1>
+
+                <!-- The navigation-bar -->
+                <nav class="header-nav">
+                    <ul>
+                        <li><a class="current" href="index.html">Home</a></li>
+                        <li><a href="members.html">Members</a></li>
+                        <li><a href="downloads.html">Downloads</a></li>
+                        <li><a href="highway-map.html">Highway-Map</a></li>
+                    </ul>
+                </nav>
+            
+                <!-- Hamburger Navigation-Bar Toggle -->
+                <div class="hamburger-nav bold">
+                    <label for="header-nav-toggle"><img src="img/Hamburger%20Menu%20Button.png" alt="Hamburger Menu Button"/></label>
+                    <input id="header-nav-toggle" type="checkbox"/>
+                    
+                    <!-- Drop-down Menu -->
+                    <div class="hamburger-menu">
+                        <a href="index.html">Home</a>
+                        <a href="members.html">Members</a>
+                        <a href="downloads.html">Downloads</a>
+                        <a href="highway-map.html">Highway-Map</a>
+                    </div>
+                </div>
+            </header>
+
+            <!-- The main content of the website -->
+            <main>
+                <!-- Welcoming Banner -->
+                <section class="banner bold">
+                    <img src="img/Home%20Page%20Banner.png" atl="Epic Minecraft Mountains"/>
+                    <h2>Welcome to <br/>Friends Time!</h2>
+                    <a class="large-play-button" href="start.html">Play</a>
+                </section>
+                <!-- Responsive Banner -->
+                <section class="small-banner bold">
+                    <img src="img/Home%20Page%20Banner%20Portrait.png" atl="Tall Minecraft Mountains"/>
+                    <div class="small-banner-content">
+                        <h2>Welcome <br/>to <br/> Friends Time!</h2>
+                        <a class="small-play-button" href="start.html"><img src="images/White%20Play%20Button.png" alt="Play Button"/></a>
+                    </div>
+                </section>
+
+                <!-- Navagiation to more pages -->
+                <section class="home-container">
+                    <article class="large-box">
+                        <a href="news.html"><h3>Announcements</h3></a>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis ut varius ipsum. Suspendisse iaculis orci dictum leo iaculis, id lacinia nulla consectetur. Mauris non tincidunt.</p>
+                    </article>
+                    <article class="small-box">
+                        <a href="explore.html"><h3>Explore</h3></a>
+                        <img src="img/Guardian%20Temple%20Entrance.png" alt="Shaders Temple"/>
+                        <p>Adventure! Journey to the furthest corners of the world, with your friends. Write your own stories and share them here. A collection of some of the most memorable times is here.</p>
+                    </article>
+                    <article class="small-box">
+                        <a href="podcast.html"><h3>Podcasts</h3></a>
+                        <img src="img/Friends%20Time%20Studio%20Podcast%20Logo.png" alt="Gradient Microphone"/>
+                        <p>Do you like to hear nerds chat about random things? Well, this is just the right place for you. Here, we talk about some of the most important topics. From the latest gaming news, to the order of how you prepare your cereal – we have it all.</p>
+                    </article>
+                </section>
+            </main>
+
+            <!-- Footer of the website -->
+            <footer>
+                <!-- Main Footer -->
+                <section class="main-footer">
+                        <div class="footer-about">
+                            <h4>About us</h4>
+                            <p>Friends Time was originally three friends, forming a social media group chat. Over time, we gained more friends, adding to the group. Today, Friends Time Studio is expanding its horizons! This is our Minecraft server.</p>
+                        </div>
+                    <div>
+                        <ul>
+                            <h4>Site-navigation</h4>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="members.html">Members</a></li>
+                            <li><a href="explore.html">Explore</a></li>
+                            <li><a href="news.html">Announcements</a></li>
+                            <li><a href="podcast.html">Podcasts</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <ul>
+                            <h4>Useful links</h4>
+                            <li><a href="downloads.html">Downloads</a></li>
+                            <li><a href="highway-map.html">Highway-Map</a></li>
+                            <li><a href="faq.html">FAQ</a></li>
+                            <li><a href="report.html">Report</a></li>
+                            <li><a href="ban-appeal.html">Ban-Appeal</a></li>
+                            <li><a href="rules.html">Rules</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <ul>
+                            <h4>Contacts</h4>
+                            <li><a>Discord</a></li>
+                            <li><a>Instagram</a></li>
+                            <li><a>Email</a></li>
+                        </ul>
+                    </div>
+                </section>
+                
+                <!-- Responsive Footer -->
+                <section class="responsive-footer">
+                    <label for="about-us-toggle">
+                        <h4>About us</h4>
+                    </label>
+                    <input id="about-us-toggle" type="checkbox"/>
+                    <p class="about-us">Friends Time was originally three friends, forming a social media group chat. Over time, we gained more friends, adding to the group. Today, Friends Time Studio is expanding its horizons! This is our Minecraft server.</p>
+                    
+                    <label for="footer-site-nav-toggle">
+                        <h4>Site-navigation</h4>
+                    </label>
+                    <input id="footer-site-nav-toggle" type="checkbox"/>
+                    <ul class="footer-site-nav-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="members.html">Members</a></li>
+                        <li><a href="explore.html">Explore</a></li>
+                        <li><a href="news.html">Announcements</a></li>
+                        <li><a href="podcast.html">Podcasts</a></li>
+                    </ul>
+                    
+                    <label for="useful-links-toggle">
+                        <h4>Useful links</h4>
+                    </label>
+                    <input id="useful-links-toggle" type="checkbox"/>
+                    <ul class="useful-links">
+                        <li><a href="downloads.html">Downloads</a></li>
+                        <li><a href="highway-map.html">Highway-Map</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="report.html">Report</a></li>
+                        <li><a href="ban-appeal.html">Ban-Appeal</a></li>
+                        <li><a href="rules.html">Rules</a></li>
+                    </ul>
+                    
+                    <label for="contacts-toggle">
+                        <h4>Contacts</h4>
+                    </label>
+                    <input id="contacts-toggle" type="checkbox"/>
+                    <ul class="contact-links">
+                        <li><a>Discord</a></li>
+                        <li><a>Instagram</a></li>
+                        <li><a>Email</a></li>
+                    </ul>
+                </section>
+
+                <!-- Legal -->
+                <section class="copyright">Copyright &copy; 2021 Friends Time Studio</section>
+            </footer>
+        </div>
+    </body>
+</html>
